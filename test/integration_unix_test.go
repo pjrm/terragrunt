@@ -13,10 +13,7 @@ import (
 	"github.com/stretchr/testify/require"
 )
 
-const (
-	testFixtureDownloadPath                      = "fixtures/download"
-	testFixtureLocalRelativeArgsUnixDownloadPath = "fixtures/download/local-relative-extra-args-unix"
-)
+
 
 // buildSymlinksExperimentFixture lays out a tree with one real unit at `a` and
 // two symlinks (`b`, `c`) pointing to it, all referencing a shared module. It
